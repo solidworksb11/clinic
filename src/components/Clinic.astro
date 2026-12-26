@@ -13,12 +13,12 @@ steps:[['أخبرنا بما يهمّك','ابدأ بسؤال عن بشرتك و
 faqs:[['هل أحتاج إلى اختيار الجلسة مسبقاً؟','لا. يمكنك البدء باستشارة ومناقشة الخيارات قبل اختيار أي جلسة.'],['هل أحتاج إلى وقت للتعافي؟','يختلف ذلك بحسب الإجراء وحالة البشرة. ناقش ما يناسب جدولك مع الأخصائي قبل اتخاذ القرار.']],
 } : {
 brand:'رواسي لطب الأسنان', label:'طب الأسنان الرقمي',
-title:'خطّة واضحة لأسنانك.', intro:'هل تحتاج إلى حشوة أم تلبيسة؟ ابدأ بفحص يوضّح حالة السن، وتعرّف على خيارات الترميم والمسح الرقمي عندما يكون مناسباً.',
-art:'dental.svg', artLabel:'رسم توضيحي لتاج سن مخطّط رقمياً فوق خطوط مستوحاة من ساحل مسقط',
-caption:'من الفحص إلى خطة الترميم', services:'تعرّف على خيارات الترميم', detail:'نشرح لك دور التقنية في كل خطوة، بلغة واضحة.',
+title:'ابتسامتك تبدأ بخطّة واضحة.', intro:'حشوة أم تلبيسة؟ في زيارتك الأولى تتعرّف على حالة السن، وتناقش مع الطبيب خيارات الترميم وعدد الزيارات والتكلفة المتوقّعة قبل أن تقرّر.',
+art:'dental-hero.webp', artLabel:'صورة توضيحية لامرأة تبتسم ابتسامة طبيعية في إضاءة ناعمة',
+caption:'صورة توضيحية · لا تمثّل نتيجة علاج', services:'تعرّف على خيارات الترميم', detail:'نشرح لك دور التقنية في كل خطوة، بلغة واضحة.',
 cards:[['المسح الرقمي داخل الفم','تعرّف على طريقة تسجيل شكل الأسنان رقمياً، وكيف يساعد المسح الطبيب في تخطيط الترميم عند الحاجة.'],['تلبيسات بتصميم رقمي','اسأل طبيبك عن التيجان الخزفية المصمّمة رقمياً، وهل تلائم حالة السن وكم زيارة قد تحتاج.'],['حشوات بلون السن','ناقش متى تكون الحشوة بلون السن خياراً مناسباً، ومتى تستدعي حالة السن نوعاً آخر من الترميم.']],
 steps:[['الفحص أولاً','يفحص الطبيب السن ويستمع إلى أسئلتك وما ترغب في علاجه.'],['شرح الخيارات','تعرّف على سبب اقتراح المسح أو التصوير، وعلى الفروق بين خيارات الترميم.'],['اتفق على خطة الزيارة','اسأل عن عدد الزيارات والتكلفة والعناية بعد الإجراء قبل أن تقرّر.']],
-faqs:[['هل يمكن عمل تلبيسة في زيارة واحدة؟','قد يكون ذلك ممكناً لبعض الحالات عند توفّر التقنية المناسبة. يحدّد الطبيب عدد الزيارات بعد الفحص.'],['هل المسح الرقمي هو نفسه الأشعة؟','لا. المسح يسجّل شكل سطح السن، بينما تعطي الأشعة معلومات مختلفة. الطبيب يحدّد ما تحتاجه الحالة.']],
+faqs:[['هل ألتزم بأي إجراء في الزيارة الأولى؟','تبدأ الزيارة بفحص ومناقشة الخيارات. يمكنك أن تسأل عن البدائل والتكلفة والمدة قبل الموافقة على أي إجراء.'],['هل يمكن عمل تلبيسة في زيارة واحدة؟','قد يكون ذلك ممكناً لبعض الحالات عند توفّر التقنية المناسبة. يحدّد الطبيب عدد الزيارات بعد الفحص.'],['هل المسح الرقمي هو نفسه الأشعة؟','لا. المسح يسجّل شكل سطح السن، بينما تعطي الأشعة معلومات مختلفة. الطبيب يحدّد ما تحتاجه الحالة.']],
 };
 ---
 <!doctype html>
@@ -42,15 +42,16 @@ faqs:[['هل يمكن عمل تلبيسة في زيارة واحدة؟','قد ي
 <h1 id="headline">{c.title}</h1>
 <p class="intro">{c.intro}</p>
 <div class="flex flex-wrap items-center gap-5"><a class="pill primary" href="#request">اطلب استشارة <span aria-hidden="true">↖</span></a><a class="textlink" href="#options">تعرّف على الخيارات ↓</a></div>
-{skin && <div class="skin-details" aria-label="محاور الاستشارة"><span>الترطيب</span><span>ملمس البشرة</span><span>تفاوت اللون</span></div>}
+{skin ? <div class="skin-details" aria-label="محاور الاستشارة"><span>الترطيب</span><span>ملمس البشرة</span><span>تفاوت اللون</span></div> : <div class="dental-cues" aria-label="محاور الزيارة"><span>فحص السن</span><span>خيارات الترميم</span><span>المدة والتكلفة</span></div>}
 <div class="small-note">تجربة عرض فقط، ولا تُطلب بيانات شخصية</div>
 </div>
-<figure class="hero-art"><img src={base+'/'+c.art} width={skin?1260:760} height={skin?945:640} alt={c.artLabel} fetchpriority="high" /><figcaption>{c.caption}<span>مسقط · عُمان</span></figcaption></figure>
+<figure class="hero-art"><img src={base+'/'+c.art} width="1260" height="945" alt={c.artLabel} fetchpriority="high" /><figcaption>{c.caption}<span>مسقط · عُمان</span></figcaption></figure>
 </section>
 <section class="wrap section" id="options"><div class="eyebrow">٠١ / الخيارات</div><h2>{c.services}</h2><p class="lead">{c.detail}</p>
 <div class="grid gap-4 md:grid-cols-3 cardgrid">
-{c.cards.map(([title,desc],i)=><article class="card"><span class="cardnumber">٠{(i+1).toLocaleString("ar-OM-u-nu-arab")}</span><h3>{title}</h3><p>{desc}</p><a href="#request" class="cardlink">استفسر عن الخدمة <span aria-hidden="true">↖</span></a></article>)}
+{c.cards.map(([title,desc],i)=><article class="card"><span class="cardnumber">٠{(i+1).toLocaleString("ar-OM-u-nu-arab")}</span><h3>{title}</h3><p>{desc}</p><a href="#request" class="cardlink" data-service={skin ? undefined : title} aria-label={skin ? undefined : "استفسر عن " + title}>استفسر عن الخدمة <span aria-hidden="true">↖</span></a></article>)}
 </div></section>
+{!skin && <section class="wrap dental-first" aria-labelledby="first-visit-title"><div class="dental-first-copy"><div class="eyebrow">قبل أن تقرّر</div><h2 id="first-visit-title">ماذا تعرف في زيارتك الأولى؟</h2><p>هدف الفحص أن تفهم حالة السن وما يناسبها. إذا اقترح الطبيب المسح الرقمي، يوضّح لك ما الذي يبيّنه وكيف يساعد في التخطيط.</p><ul><li>الخيار المقترح والبدائل المناسبة.</li><li>عدد الزيارات والتكلفة المتوقّعة.</li><li>ما تحتاج إليه بعد الإجراء.</li></ul></div><figure><img src={base+'/dental.svg'} width="760" height="640" alt="رسم توضيحي لتلبيسة مخطّطة رقمياً" loading="lazy" decoding="async" /><figcaption>رسم توضيحي للتخطيط الرقمي · ليس سجلاً لمريض</figcaption></figure></section>}
 <section class="workflow"><div class="wrap section grid gap-8 md:grid-cols-2">
 <div><div class="eyebrow">٠٢ / الزيارة</div><h2>كيف تبدأ زيارتك؟</h2><p class="lead">من أول سؤال إلى قرارك، هذه هي الخطوات.</p></div>
 <ol>{c.steps.map(([title,desc],i)=><li><b>٠{(i+1).toLocaleString("ar-OM-u-nu-arab")}</b><div><h3>{title}</h3><p>{desc}</p></div></li>)}</ol>
@@ -84,6 +85,13 @@ faqs:[['هل يمكن عمل تلبيسة في زيارة واحدة؟','قد ي
     }
     result.textContent=`معاينة الطلب: ${service.value} · ${time.value}. لم يُحجز موعد ولم يُرسل شيء.`;
     result.dataset.kind='success';
+  });
+  document.querySelectorAll<HTMLAnchorElement>('[data-service]').forEach(link=>{
+    link.addEventListener('click',()=>{
+      if(!service || !link.dataset.service) return;
+      service.value=link.dataset.service;
+      service.dispatchEvent(new Event('change'));
+    });
   });
   [service,time].forEach(field=>field?.addEventListener('change',()=>{
     field.removeAttribute('aria-invalid');

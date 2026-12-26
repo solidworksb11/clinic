@@ -11,3 +11,15 @@ These two fictional clinics are independent portfolio concepts, not commissioned
 ## Links
 - Skin: https://solidworksb11.github.io/clinic/
 - Dental: https://solidworksb11.github.io/clinic/dental.html
+
+## Dental redesign: global and Muscat benchmarks
+This was a qualitative review of public pages, not an experiment or an assessment of their conversion rates.
+
+| Benchmark | Observed choice | Portfolio decision |
+| --- | --- | --- |
+| [Marylebone Smile Clinic](https://marylebonesmileclinic.co.uk/your-first-visit/) and [The London Smile Clinic](https://www.londonsmile.co.uk/what-happens-smile-design-consultation/) | First-visit pages replace uncertainty with a walk-through and options before commitment. | Put the expected takeaways from the first visit ahead of the request form. |
+| [Bupa Dental Care](https://www.bupa.co.uk/dental/dental-care/treatments/private-cosmetic-dentistry) | States that fees are discussed before treatment. | Explain when costs and visit count are discussed, with no sample prices. |
+| [Cleveland Clinic](https://my.clevelandclinic.org/health/procedures/10923-dental-crowns) and [Mayo Clinic](https://www.mayoclinic.org/departments-centers/dental-specialties/sections/overview/ovc-20555167) | Explain the device through what it helps plan, not as a guarantee. | Keep an original digital illustration as a secondary aid; avoid one-visit or painless promises. |
+| [Wassan](https://www.wassandental.com/technology/), [Finland Dental](https://finlanddental.com/ar/booknow), and [DG Marketing](https://dgmarketing.om/ar/industries/dental-clinic-marketing-oman/) | Digital dentistry is recognizable locally and booking paths are clearly signposted. | Retain plain Arabic and RTL; the service card passes its choice to the local-only preview form. |
+
+The hero smile is an original generated illustration in photographic style, not evidence from a patient or an outcome. No testimonials, provider credentials, lead metrics or treatment prices were invented. A real implementation would measure completed enquiries and confirmed bookings, not assume a conversion lift.

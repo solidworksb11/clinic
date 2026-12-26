@@ -23,3 +23,17 @@ html[data-theme=skin] #options{border-block-start:1px solid var(--line)}
 html[data-theme=skin] .cardnumber{background:var(--skin-rose)}
 @media(max-width:700px){html[data-theme=skin] .hero-art{border-radius:2.55rem 2.55rem 1rem 1rem}html[data-theme=skin] .skin-details{margin-top:16px}html[data-theme=skin] .hero-art img{aspect-ratio:5/4;object-position:55% 41%}html[data-theme=skin] .herocopy::before{inset:-1rem -.5rem -1rem 0}}
 @media(max-width:700px){html[data-theme=skin] .hero{gap:1.35rem;padding-block:20px 34px}html[data-theme=skin] .hero-art{order:-1}html[data-theme=skin] .hero-art img{aspect-ratio:1.55;object-position:55% 40%}html[data-theme=skin] .hero-art figcaption{padding:7px 12px}html[data-theme=skin] .hero h1{margin-top:10px;font-size:clamp(2.4rem,9.3vw,4.2rem)}}
+/* Dentistry: a human opening, with technical detail placed after the service choice. */
+html[data-theme=dental] .hero-art{background:#e5ebe3;box-shadow:0 24px 60px #12333420;border-radius:4rem 1.4rem 1.4rem 1.4rem}
+html[data-theme=dental] .hero-art img{height:auto;aspect-ratio:6/5;object-fit:cover;object-position:55% 40%}
+html[data-theme=dental] .hero-art figcaption{font-size:.77rem;background:#f7f9f2}
+html[data-theme=dental] .hero h1{max-width:13ch}
+html[data-theme=dental] .dental-cues{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:22px}
+html[data-theme=dental] .dental-cues span{border:1px solid var(--line);background:#fafcf5;border-radius:999px;padding:.3rem .66rem;color:var(--brand);font-weight:600;font-size:.81rem}
+html[data-theme=dental] .dental-cues+.small-note{margin-top:8px}
+.dental-first{display:grid;grid-template-columns:1fr .75fr;gap:2rem;align-items:center;margin-block:0 68px;padding:clamp(18px,4.5vw,47px);border:1px solid var(--line);border-radius:1.55rem;background:var(--soft)}
+.dental-first h2{font-size:clamp(1.75rem,4vw,3rem);line-height:1.25;font-weight:700;margin:7px 0 11px}.dental-first p{color:var(--muted);max-width:46ch}.dental-first ul{margin-block:14px 0;display:grid;gap:7px;font-weight:600}
+.dental-first li{display:flex;gap:.55rem;align-items:baseline}.dental-first li::before{content:'✓';color:var(--brand);font-weight:700}
+.dental-first figure{border:1px solid var(--line);border-radius:1rem;overflow:hidden;background:var(--card);margin:0}.dental-first img{display:block;width:100%;height:auto;aspect-ratio:1.6;object-fit:cover}
+.dental-first figcaption{padding:7px 11px;color:var(--muted);font-size:.76rem}
+@media(max-width:700px){html[data-theme=dental] .hero{gap:1.3rem;padding-block:20px 34px}html[data-theme=dental] .hero-art{order:-1;border-radius:2.55rem 2.55rem 1rem 1rem}html[data-theme=dental] .hero-art img{aspect-ratio:1.55;object-position:55% 40%}html[data-theme=dental] .hero-art figcaption{padding:7px 12px}html[data-theme=dental] .hero h1{margin-top:10px;font-size:clamp(2.4rem,9.3vw,4.2rem)}html[data-theme=dental] .dental-cues{margin-top:15px}.dental-first{grid-template-columns:1fr;margin-block-end:44px;gap:1rem}}
