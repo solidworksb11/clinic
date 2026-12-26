@@ -5,6 +5,6 @@
 <path d="M302 229c-8-64 19-98 59-112 28-10 49 2 72 9 28-9 55-24 86-6 54 31 57 83 36 137-11 29-20 40-28 68-11 42-17 98-40 112-45 27-34-91-58-95-26 1-15 123-63 95-28-16-30-91-41-127-10-29-18-54-23-81z" fill="url(#c)" stroke="#d7f0e9" stroke-width="2"/>
 <path d="M313 200c18-44 72-37 100-30 30 8 48-5 79-4 20 1 45 8 59 29M342 145c15-11 45-9 64 1 19 9 36 5 58-3 27-10 46-9 64 4M326 280c30 17 74 13 105 0 34 8 79 13 111-9M363 341c8 21 13 60 17 83M494 335c-7 26-9 56-17 87" fill="none" stroke="#286972" opacity=".43" stroke-width="2.2" stroke-linecap="round"/>
 <path d="M209 269h103m250-74h78m-85 158h85M321 265l-11 4m252-73 16-11m-26 169 18 13" stroke="#bce6dd" fill="none" opacity=".8"/>
-<g fill="#d2eee8" font-family="system-ui,sans-serif" letter-spacing="2"><text x="53" y="68" font-size="11">RAWASI / DIGITAL DENTISTRY</text><text x="53" y="275" font-size="11">01 / SURFACE</text><text x="578" y="179" font-size="9">02 / CONTOUR</text><text x="578" y="340" font-size="9">03 / MARGIN</text><text x="53" y="583" font-size="9">ILLUSTRATIVE CAD MODEL</text></g>
-<circle cx="312" cy="269" r="4" fill="#c2f0e1"/><circle cx="562" cy="195" r="4" fill="#c2f0e1"/><circle cx="555" cy="353" r="4" fill="#c2f0e1"/>
+
+<path d="M0 562c104-81 173-26 240-28s115-58 201-25 164 30 319-19M0 594c104-81 173-26 240-28s115-58 201-25 164 30 319-19M0 626c104-81 173-26 240-28s115-58 201-25 164 30 319-19" fill="none" stroke="#c5e1dc" opacity=".26" stroke-width="1.5"/><circle cx="312" cy="269" r="4" fill="#c2f0e1"/><circle cx="562" cy="195" r="4" fill="#c2f0e1"/><circle cx="555" cy="353" r="4" fill="#c2f0e1"/>
 </svg>

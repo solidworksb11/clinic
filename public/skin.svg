@@ -6,7 +6,7 @@
 <path d="M349 485c-33-30-52-73-55-133-6-94 36-189 125-228 58-26 124-17 163 13 25 19 43 45 51 74-46-17-80-44-97-71-21 75-70 109-114 136-50 30-56 99-26 147 9 14 25 32 42 43-21 33-27 79-20 174H266c21-77 53-112 83-155z" fill="#763c4c"/>
 <path d="M409 136c-70 35-113 109-113 192 0 67 19 112 57 151M390 167c-54 42-85 112-83 175 1 43 14 94 44 125M434 130c-69 27-117 108-118 190" fill="none" stroke="#e0ac9b" opacity=".61" stroke-width="1.5"/>
 <path d="M556 306c16-11 38-9 49 1-16 10-34 10-49-1zM572 292c13-7 31-6 42 2M588 425c11-3 21-4 31-3M522 478c-29-2-47-10-60-23" fill="none" stroke="#793b4e" stroke-width="2.1" stroke-linecap="round"/>
-<circle cx="102" cy="117" r="39" fill="none" stroke="#f7e4dc" opacity=".82"/><path d="M102 91v52m-26-26h52m-44-18 36 36m-36 0 36-36" stroke="#f7e4dc" opacity=".75"/>
+<path d="M56 498V205c0-57 60-103 119-132 59 29 119 75 119 132v293M70 498V204c0-47 52-87 105-115 53 28 105 68 105 115v294" stroke="#f8e3d3" opacity=".8" fill="none" stroke-width="2"/><path d="M72 500h218" stroke="#f8e3d3" opacity=".7"/><circle cx="102" cy="117" r="39" fill="none" stroke="#f7e4dc" opacity=".82"/><path d="M102 91v52m-26-26h52m-44-18 36 36m-36 0 36-36" stroke="#f7e4dc" opacity=".75"/>
 <path d="M0 582h760" stroke="#ffeadf" opacity=".4"/>
-<g fill="#592d39" font-family="system-ui,sans-serif" letter-spacing="3"><text x="56" y="214" font-size="12">NASMA</text><text x="56" y="236" font-size="9">SKIN STUDY / 01</text></g>
+
 </svg>
