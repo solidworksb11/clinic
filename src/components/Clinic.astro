@@ -1,0 +1,91 @@
+---
+import './clinic.css';
+const skin=Astro.props.type==='skin';
+const base=import.meta.env.BASE_URL.replace(/\/$/,'');
+const c=skin ? {
+brand:'Nasma Skin Studio', label:'Skin consultation  /  Muscat', arabic:'استشارة البشرة',
+title:'A clearer plan for your skin.', intro:'Start with a conversation about your skin, your routine and what you want to change. Explore modern skin treatments with a consultation-led approach.',
+art:'skin.svg', artLabel:'An original abstract illustration of layered skin and light',
+caption:'01 / THE SKIN STUDIO', services:'Explore skin treatments', detail:'Protocols don’t start with a device. They start with your skin.',
+cards:[['Skin consultation','Review skin concerns, current products and priorities. Discuss options, expected downtime and aftercare before deciding.'],['RF microneedling','Learn what radiofrequency microneedling involves and ask whether it may be appropriate for your goals.'],['Hydration-focused facials','Explore a gentler option and ask how it fits your skin type and existing routine.']],
+steps:[['Talk about your goals','Share what matters to you and ask about timing, cost and aftercare.'],['Understand your options','Compare the options with a clinician and discuss whether treatment is suitable.'],['Choose when you’re ready','Decide whether you want to proceed after reviewing the plan.']],
+faqs:[['Do I need to choose a treatment before the consultation?','No. A consultation is a chance to discuss suitable options rather than pick a treatment first.'],['What about downtime?','Recovery and aftercare vary with the treatment and individual. Ask the clinician about your specific circumstances.']],
+} : {
+brand:'Rawasi Dental Studio', label:'Digital dentistry  /  Muscat', arabic:'طب الأسنان الرقمي',
+title:'See the plan behind your smile.', intro:'Explore digital scans, tooth-coloured restorations and crown options. A consultation starts with understanding what your tooth needs.',
+art:'dental.svg', artLabel:'An original abstract illustration of a digitally planned dental crown',
+caption:'02 / THE DENTAL STUDIO', services:'Explore dental options', detail:'A digital workflow, explained in plain language.',
+cards:[['Intraoral scanning','See how a digital impression can help the dental team capture the shape of your teeth.'],['CAD/CAM crowns','Ask whether digitally designed and milled ceramic restorations may be an option for your tooth.'],['Tooth-coloured fillings','Discuss materials and when a filling might be considered instead of other restoration options.']],
+steps:[['Start with an examination','Your dentist checks the tooth and asks what matters to you.'],['Review the plan','Discuss whether imaging is needed and compare the treatment options.'],['Agree the timing','Ask about the number of visits, costs and aftercare before proceeding.']],
+faqs:[['Can a crown be made in one visit?','Some clinics can offer same-visit CAD/CAM restorations in suitable cases. Your dentist determines whether this is appropriate.'],['Is a digital scan the same as an X-ray?','No. A surface scan and dental radiographs capture different information. Ask your dentist which records they need.']],
+};
+---
+<!doctype html>
+<html lang="en" data-theme={skin?'skin':'dental'}>
+<head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content={c.intro} /><meta name="robots" content="noindex, nofollow" />
+<title>{c.brand} | Muscat clinic landing page concept</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demo-strip"><span>PORTFOLIO CONCEPT</span> Fictional clinic · No real appointments</div>
+<header class="wrap mast flex items-center justify-between gap-5">
+<a class="wordmark" href={base+(skin?'/':'/dental/')}><span class="mark" aria-hidden="true">✦</span>{c.brand}</a>
+<nav aria-label="Page links" class="flex items-center gap-5"><a class="other" href={base+(skin?'/dental/':'/')}>{skin?'Dental concept':'Skin concept'}</a><a href="#request" class="pill nav-cta">Try booking <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main">
+<section class="wrap hero grid items-center gap-8 lg:grid-cols-2" aria-labelledby="headline">
+<div class="herocopy">
+<div class="eyebrow"><span class="dot"></span>{c.label} <span lang="ar" dir="rtl" class="arabic">{c.arabic}</span></div>
+<h1 id="headline">{c.title}</h1>
+<p class="intro">{c.intro}</p>
+<div class="flex flex-wrap items-center gap-5"><a class="pill primary" href="#request">Request a consultation <span aria-hidden="true">↗</span></a><a class="textlink" href="#options">Explore options ↓</a></div>
+<div class="small-note">Demonstration only · No personal information required</div>
+</div>
+<figure class="hero-art"><img src={base+'/'+c.art} width="760" height="640" alt={c.artLabel} fetchpriority="high" /><figcaption>{c.caption}<span>23° N / MUSCAT</span></figcaption></figure>
+</section>
+<section class="wrap section" id="options"><div class="eyebrow">01 / OPTIONS</div><h2>{c.services}</h2><p class="lead">{c.detail}</p>
+<div class="grid gap-4 md:grid-cols-3 cardgrid">
+{c.cards.map(([title,desc],i)=><article class="card"><span class="cardnumber">0{i+1}</span><h3>{title}</h3><p>{desc}</p><a href="#request" class="cardlink">Try the enquiry form <span aria-hidden="true">↗</span></a></article>)}
+</div></section>
+<section class="workflow"><div class="wrap section grid gap-8 md:grid-cols-2">
+<div><div class="eyebrow">02 / YOUR VISIT</div><h2>Know what happens next.</h2><p class="lead">A simple path from first question to an informed decision.</p></div>
+<ol>{c.steps.map(([title,desc],i)=><li><b>0{i+1}</b><div><h3>{title}</h3><p>{desc}</p></div></li>)}</ol>
+</div></section>
+<section id="request" class="wrap section grid gap-8 md:grid-cols-2">
+<div><div class="eyebrow">03 / REQUEST</div><h2>Start with a consultation.</h2><p class="lead">Try the booking experience as a visitor. Nothing is sent, saved or booked.</p>
+<div class="faq">{c.faqs.map(([q,a])=><details><summary>{q}</summary><p>{a}</p></details>)}</div></div>
+<div class="formpanel" id="demo-panel"><h3>Consultation request</h3><p>Choose an option and a preferred time to preview the confirmation.</p>
+<div class="demo-inputs"><label for="service">I’m interested in</label><select id="service"><option value="">Select an option</option>{c.cards.map(([s])=><option>{s}</option>)}</select>
+<label for="time">Preferred time</label><select id="time"><option value="">Select a time window</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+<button type="button" class="pill primary" id="preview">Preview my request <span aria-hidden="true">↗</span></button>
+<p id="result" class="result" role="status" aria-live="polite"></p></div>
+<noscript><p>Enable JavaScript to interact with this local demo.</p></noscript></div>
+</section>
+</main>
+<footer><div class="wrap foot flex flex-wrap items-center justify-between gap-4"><div class="wordmark"><span aria-hidden="true">✦</span>{c.brand}</div><div>Independent portfolio concept · Not a healthcare provider</div><a href={base+(skin?'/dental/':'/')}>View {skin?'dental':'skin'} concept ↗</a></div></footer>
+<script>
+  const service=document.querySelector<HTMLSelectElement>('#service');
+  const time=document.querySelector<HTMLSelectElement>('#time');
+  const result=document.querySelector<HTMLParagraphElement>('#result');
+  const button=document.querySelector<HTMLButtonElement>('#preview');
+  button?.addEventListener('click',()=>{
+    if(!service || !time || !result) return;
+    if(!service.value || !time.value){
+      const missing=!service.value ? service : time;
+      missing.setAttribute('aria-invalid','true');
+      result.textContent='Select a service and preferred time to continue.';
+      result.dataset.kind='error';
+      missing.focus();
+      return;
+    }
+    result.textContent=`Demo request ready: ${service.value} · ${time.value}. No appointment was booked and nothing was sent.`;
+    result.dataset.kind='success';
+  });
+  [service,time].forEach(field=>field?.addEventListener('change',()=>{
+    field.removeAttribute('aria-invalid');
+    if(result){result.textContent='';delete result.dataset.kind;}
+  }));
+</script>
+</body></html>
