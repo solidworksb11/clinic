@@ -8,3 +8,18 @@ html[lang=ar-OM]{--ar:"IBM Plex Arabic","Segoe UI",Tahoma,sans-serif;--surface:#
 html[lang=ar-OM][data-theme=dental]{--surface:#f3f5ef;--ink:#193236;--muted:#405d5e;--brand:#174e57;--line:#cbd9d0;--soft:#e6ede5;--card:#fafbf5;--accent:#cce2da}
 html[lang=ar-OM] body{font-family:var(--ar);line-height:1.75}html[lang=ar-OM] .hero h1{letter-spacing:0;font-size:clamp(2.7rem,5.25vw,5.5rem);line-height:1.11;font-weight:700;max-width:12ch}html[lang=ar-OM] .section h2{letter-spacing:0;font-weight:700;line-height:1.16;font-size:clamp(2rem,4vw,3.8rem)}html[lang=ar-OM] .demo-strip,html[lang=ar-OM] .eyebrow,html[lang=ar-OM] .hero-art figcaption,html[lang=ar-OM] .wordmark{letter-spacing:0}html[lang=ar-OM] .demo-strip span{margin-inline-end:.65rem;margin-right:0}html[lang=ar-OM] .eyebrow{font-size:.92rem}html[lang=ar-OM] .arabic{border-inline-start:1px solid var(--line);padding-inline-start:.55rem}html[lang=ar-OM] .hero-art{border-start-start-radius:92px;border-start-end-radius:92px}html[lang=ar-OM] .intro{font-size:clamp(1.03rem,1.3vw,1.2rem)}html[lang=ar-OM] .skip{inset-inline-start:1rem;left:auto}html[lang=ar-OM] .hero-art figcaption{font-size:.84rem}html[lang=ar-OM] h3{line-height:1.45}html[lang=ar-OM] .cardnumber{font-size:1rem}html[lang=ar-OM] .workflow li b{font-size:1rem}html[lang=ar-OM] .foot{font-size:.9rem}
 @media(max-width:700px){html[lang=ar-OM] .hero h1{font-size:clamp(2.65rem,10vw,4.2rem)}html[lang=ar-OM] .hero-art{border-start-start-radius:58px;border-start-end-radius:58px}html[lang=ar-OM] .mast .wordmark{font-size:.91rem}html[lang=ar-OM] .eyebrow{font-size:.83rem}html[lang=ar-OM] .demo-strip{font-size:.72rem}html[lang=ar-OM] .pill{white-space:normal}}
+/* Skin concept: warm editorial portrait, with restrained service cues. */
+html[data-theme=skin]{--skin-plaster:#fcf7ee;--skin-rose:#f0e2d9}
+html[data-theme=skin] .hero-art{background:var(--skin-rose);box-shadow:0 24px 64px #64493918;border-radius:49% 49% 1.6rem 1.6rem / 22% 22% 1.6rem 1.6rem}
+html[data-theme=skin] .hero-art img{height:auto;aspect-ratio:6/5;object-fit:cover;object-position:55% 41%}
+html[data-theme=skin] .hero-art figcaption{background:var(--skin-plaster);font-size:.77rem}
+html[data-theme=skin] .hero{position:relative}
+html[data-theme=skin] .herocopy{position:relative;isolation:isolate}
+html[data-theme=skin] .herocopy::before{content:'';position:absolute;inset:-1.6rem -1.7rem -2rem 0;background:radial-gradient(ellipse at 86% 32%,#edd5c85c 0,transparent 71%);z-index:-1;pointer-events:none}
+html[data-theme=skin] .skin-details{margin-top:24px;display:flex;flex-wrap:wrap;gap:.45rem}
+html[data-theme=skin] .skin-details span{padding:.32rem .67rem;border:1px solid var(--line);border-radius:100px;font-size:.81rem;font-weight:600;background:#fff9f27d;color:var(--brand)}
+html[data-theme=skin] .skin-details + .small-note{margin-top:9px}
+html[data-theme=skin] #options{border-block-start:1px solid var(--line)}
+html[data-theme=skin] .cardnumber{background:var(--skin-rose)}
+@media(max-width:700px){html[data-theme=skin] .hero-art{border-radius:2.55rem 2.55rem 1rem 1rem}html[data-theme=skin] .skin-details{margin-top:16px}html[data-theme=skin] .hero-art img{aspect-ratio:5/4;object-position:55% 41%}html[data-theme=skin] .herocopy::before{inset:-1rem -.5rem -1rem 0}}
+@media(max-width:700px){html[data-theme=skin] .hero{gap:1.35rem;padding-block:20px 34px}html[data-theme=skin] .hero-art{order:-1}html[data-theme=skin] .hero-art img{aspect-ratio:1.55;object-position:55% 40%}html[data-theme=skin] .hero-art figcaption{padding:7px 12px}html[data-theme=skin] .hero h1{margin-top:10px;font-size:clamp(2.4rem,9.3vw,4.2rem)}}
