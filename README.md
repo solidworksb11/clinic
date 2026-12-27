@@ -10,3 +10,6 @@ Run npm ci, then npm run dev. Use npm run build to produce dist/. The root HTML 
 
 
 - Two-page Arabic Canva portfolio: [download the PDF](clinic-portfolio-canva.pdf).
+
+
+The web demos and the two-page PDF use the same approved illustrations: the Nasma skincare portrait and the Rawasi smile portrait.
